@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="عودة العميل — لوحة استرجاع ذكية لتجّار العطور على منصّة زد، تكتشف لماذا لا يعود المشتري لمرة واحدة وتصنع خطة عودة مخصّصة لكل عميل." />
+  <title>Customer's Way Back — عودة العميل | لوحة استرجاع لتجّار العطور على زد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="عودة العميل">
+        <span class="brand__mark">CWB</span>
+        <span class="brand__text">
+          <strong>Customer's Way Back</strong>
+          <em>عودة العميل</em>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="القائمة" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#problem">المشكلة</a>
+        <a href="#dashboard">اللوحة</a>
+        <a href="#reasons">الأسباب</a>
+        <a href="#engine">محرّك القرار</a>
+        <a href="#plan">خطة العودة</a>
+        <a href="#campaign">الحملة</a>
+        <a href="#impact">الأثر</a>
+        <a class="btn btn--solid btn--sm" href="#hero">ابدأ الاسترجاع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">منصّة استرجاع ذكية لتجّار العطور على زد</span>
+          <h1 class="hero__title">
+            Customer's Way Back
+            <span class="hero__title-ar">عودة العميل</span>
+          </h1>
+          <p class="hero__tagline">طريقة ذكية لإعادة المشترين لأوّل مرّة.</p>
+          <p class="hero__desc">
+            لوحة استرجاع لتجّار العطور على منصّة زد، تكتشف لماذا يغادر العملاء
+            وتصنع خطة العودة المناسبة لكل عميل.
+          </p>
+
+          <blockquote class="slogan">
+            «لا نمنح كل عميل خصمًا؛ بل نمنح كل عميل السبب الصحيح للعودة.»
+          </blockquote>
+
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="#campaign">ابدأ الاسترجاع</a>
+            <a class="btn btn--ghost" href="#dashboard">عرض اللوحة</a>
+          </div>
+
+          <div class="metrics">
+            <div class="metric-card">
+              <span class="metric-card__label">معدّل التكرار</span>
+              <span class="metric-card__value">15% <i>←</i> 30%</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-card__label">مشترون لمرة واحدة تم اكتشافهم</span>
+              <span class="metric-card__value">240</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-card__label">عملاء جاهزون للاسترجاع</span>
+              <span class="metric-card__value">58</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-card__label">حوافز محكومة التكلفة</span>
+              <span class="metric-card__value metric-card__value--tick">مُفعّلة</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__aside" aria-hidden="false">
+          <div class="journey">
+            <h2 class="journey__title">رحلة الاسترجاع</h2>
+            <ol class="journey__steps">
+              <li class="journey__step">
+                <span class="journey__num">1</span>
+                <span class="journey__name">اكتشف</span>
+                <span class="journey__sub">رصد المشترين لمرة واحدة</span>
+              </li>
+              <li class="journey__arrow">←</li>
+              <li class="journey__step">
+                <span class="journey__num">2</span>
+                <span class="journey__name">افهم</span>
+                <span class="journey__sub">لماذا لم يعودوا؟</span>
+              </li>
+              <li class="journey__arrow">←</li>
+              <li class="journey__step">
+                <span class="journey__num">3</span>
+                <span class="journey__name">قرّر</span>
+                <span class="journey__sub">محرّك القرار الذكي</span>
+              </li>
+              <li class="journey__arrow">←</li>
+              <li class="journey__step">
+                <span class="journey__num">4</span>
+                <span class="journey__name">استرجع</span>
+                <span class="journey__sub">خطة عودة مخصّصة</span>
+              </li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== 2. Problem ===== -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">المشكلة الأساسية</span>
+          <h2 class="section__title">المشتري لمرة واحدة</h2>
+          <p class="section__lead">
+            يشتري العملاء مرّة واحدة ولا يعودون، لأن تجربتهم الأولى قد لا تكون
+            قويّة بما يكفي لتدفعهم لطلب ثانٍ.
+          </p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card">
+            <div class="card__icon">①</div>
+            <h3>وصف لا يطابق التجربة</h3>
+            <p>وصف المنتج لم يطابق التجربة الفعليّة للعطر بعد الاستلام.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">②</div>
+            <h3>ضعف التواصل بعد الطلب</h3>
+            <p>تواصل ضعيف مع العميل بعد إتمام الطلب وأثناء انتظار الشحنة.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">③</div>
+            <h3>متابعة تسويقيّة ضعيفة</h3>
+            <p>إصدارات قديمة وتسويق متابعة ضعيف لا يمنح سببًا جديدًا للعودة.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">④</div>
+            <h3>تجربة تغليف سيّئة</h3>
+            <p>تجربة تغليف ضعيفة تُفقِد الانطباع الأول وتُضعِف الثقة.</p>
+          </article>
+        </div>
+
+        <p class="callout">
+          «معظم التجّار لا يعرفون بالضبط لماذا اختفى العميل بعد الطلب الأول.»
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 3. Dashboard Overview ===== -->
+    <section class="section section--alt" id="dashboard">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">اكتشف</span>
+          <h2 class="section__title">نظرة عامة على لوحة التاجر</h2>
+          <p class="section__lead">مؤشّرات لحظيّة تكشف حجم تسرّب المشترين لمرة واحدة.</p>
+        </div>
+
+        <div class="grid grid--5 kpis">
+          <div class="kpi">
+            <span class="kpi__label">مشترون لمرة واحدة هذا الشهر</span>
+            <span class="kpi__value">240</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">معدّل التكرار الحالي</span>
+            <span class="kpi__value">15%</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">معدّل التكرار المستهدف</span>
+            <span class="kpi__value kpi__value--gold">30%</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">جاهزون للاسترجاع اليوم</span>
+            <span class="kpi__value">58</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi__label">أبرز مشكلة</span>
+            <span class="kpi__value kpi__value--sm">عدم تطابق وصف المنتج</span>
+          </div>
+        </div>
+
+        <div class="progress-block">
+          <div class="progress-block__head">
+            <span>تحسّن معدّل التكرار</span>
+            <span><b>15%</b> &larr; الهدف <b class="gold">30%</b></span>
+          </div>
+          <div class="progress" data-progress="50" aria-label="تقدّم معدّل التكرار من 15% إلى 30%">
+            <div class="progress__fill"></div>
+            <span class="progress__marker progress__marker--start">15%</span>
+            <span class="progress__marker progress__marker--end">30%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Why Customers Did Not Return ===== -->
+    <section class="section" id="reasons">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">افهم</span>
+          <h2 class="section__title">لماذا لم يعد العملاء؟</h2>
+          <p class="section__lead">توزيع الأسباب الحقيقيّة وراء عدم عودة المشتري لأوّل مرّة.</p>
+        </div>
+        <div class="grid grid--5" id="reasonsGrid"><!-- rendered from js/data.js --></div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Feedback Collection ===== -->
+    <section class="section section--alt" id="feedback">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">افهم</span>
+          <h2 class="section__title">جمع رأي العميل بعد الطلب الأول</h2>
+          <p class="section__lead">سؤال واحد بسيط يُرسَل تلقائيًا بعد أول عمليّة شراء.</p>
+        </div>
+
+        <div class="feedback">
+          <p class="feedback__q">«كيف كانت تجربتك الأولى مع العطر؟»</p>
+          <div class="feedback__options" role="listbox" aria-label="خيارات رأي العميل">
+            <button class="chip" type="button">العطر لم يطابق الوصف</button>
+            <button class="chip" type="button">التغليف لم يكن جيّدًا</button>
+            <button class="chip" type="button">لم تصلني تحديثات كافية عن الطلب</button>
+            <button class="chip" type="button">أعجبني، لكن لا أعرف ماذا أشتري تاليًا</button>
+            <button class="chip" type="button">كانت التجربة رائعة</button>
+          </div>
+          <p class="feedback__note">
+            تساعد هذه الإجابة التاجر على فهم السبب الحقيقي وراء عدم عودة العميل،
+            بدلًا من التخمين — وهي المُدخل الذي يعتمد عليه محرّك القرار الذكي.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. The Logic Engine ===== -->
+    <section class="section" id="engine">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">قرّر</span>
+          <h2 class="section__title">محرّك القرار الذكي</h2>
+          <p class="section__lead">
+            صانع القرار الذكي داخل المنصّة. لا يرسل خصومات عشوائيّة، بل يختار
+            مسار الاسترجاع الصحيح بناءً على رأي العميل وسلوكه.
+          </p>
+        </div>
+
+        <div class="flow">
+          <span class="flow__node">رأي العميل</span>
+          <span class="flow__arrow">←</span>
+          <span class="flow__node">حالة العميل</span>
+          <span class="flow__arrow">←</span>
+          <span class="flow__node">المسار الذكي</span>
+          <span class="flow__arrow">←</span>
+          <span class="flow__node flow__node--accent">الإجراء المخصّص</span>
+        </div>
+
+        <div class="grid grid--4" id="pathsGrid"><!-- rendered from js/data.js --></div>
+
+        <p class="callout">
+          «يساعد محرّك القرار الذكي التجّار على اختيار إجراء الاسترجاع الصحيح
+          للعميل المناسب، بدلًا من إهدار المال على خصومات عشوائيّة.»
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 7. Customer Recovery Plan Table ===== -->
+    <section class="section section--alt" id="plan">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">استرجع</span>
+          <h2 class="section__title">خطة عودة العميل</h2>
+          <p class="section__lead">قائمة عمل يوميّة جاهزة للتاجر — كل صف خطة عودة مخصّصة.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="table" id="planTable">
+            <thead>
+              <tr>
+                <th>العميل</th>
+                <th>المشكلة</th>
+                <th>التشخيص</th>
+                <th>خطة العودة المقترحة</th>
+                <th>درجة الاسترجاع</th>
+                <th>الإجراء</th>
+              </tr>
+            </thead>
+            <tbody><!-- rendered from js/data.js --></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. Smart Recovery Actions ===== -->
+    <section class="section" id="actions">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">استرجع</span>
+          <h2 class="section__title">إجراءات الاسترجاع الذكيّة</h2>
+          <p class="section__lead">حوافز محكومة التكلفة — لا تعتمد على الخصومات.</p>
+        </div>
+        <div class="grid grid--4" id="actionsGrid"><!-- rendered from js/data.js --></div>
+      </div>
+    </section>
+
+    <!-- ===== 9. Campaign Builder ===== -->
+    <section class="section section--alt" id="campaign">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">استرجع</span>
+          <h2 class="section__title">منشئ حملة الاسترجاع</h2>
+          <p class="section__lead">جهّز حملة استرجاع مخصّصة في ثوانٍ — مع معاينة فوريّة للرسالة.</p>
+        </div>
+
+        <div class="builder">
+          <form class="builder__form" id="builderForm">
+            <label class="field">
+              <span>الفئة المستهدفة</span>
+              <select id="fTarget">
+                <option>المشترون لمرة واحدة</option>
+                <option>عملاء بلا طلب منذ 60 يومًا</option>
+                <option>عملاء بلا طلب منذ 90 يومًا</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>حالة العميل</span>
+              <select id="fStatus">
+                <option value="راضٍ">راضٍ</option>
+                <option value="متردّد">متردّد</option>
+                <option value="غير راضٍ">غير راضٍ</option>
+                <option value="غير نشِط">غير نشِط</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>المشكلة الرئيسيّة</span>
+              <select id="fIssue">
+                <option>عدم تطابق الوصف</option>
+                <option>ضعف التواصل</option>
+                <option>تغليف سيّئ</option>
+                <option>لا سبب للعودة</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>نوع الحافز</span>
+              <select id="fIncentive">
+                <option>نقاط ترحيبية</option>
+                <option>عيّنة عطر ثانية</option>
+                <option>ترقية تغليف</option>
+                <option>شحن مجاني</option>
+                <option>وصول مبكّر</option>
+                <option>خصم بسيط</option>
+              </select>
+            </label>
+
+            <button class="btn btn--solid btn--block" type="submit">إرسال حملة الاسترجاع</button>
+          </form>
+
+          <div class="builder__preview">
+            <span class="builder__preview-tag">معاينة الرسالة</span>
+            <div class="phone">
+              <p class="phone__msg" id="msgPreview">
+                شكرًا لطلبك الأول! بناءً على تجربتك، جهّزنا لك خطة عودة مخصّصة
+                لجعل عمليّة شرائك القادمة أسهل وأفضل.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. Impact ===== -->
+    <section class="section" id="impact">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">الأثر</span>
+          <h2 class="section__title">الأثر على عملك</h2>
+          <p class="section__lead">نتائج ملموسة تبدأ من فهم العميل قبل محاولة استرجاعه.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="impact-card"><span>↑</span><h3>رفع معدّل الشراء المتكرّر</h3></div>
+          <div class="impact-card"><span>♥</span><h3>تحسين ثقة العميل</h3></div>
+          <div class="impact-card"><span>↓</span><h3>تقليل تسرّب العملاء</h3></div>
+          <div class="impact-card"><span>₪</span><h3>تكلفة أقل من الخصومات العشوائيّة</h3></div>
+          <div class="impact-card"><span>◎</span><h3>فهم أعمق لمشكلات العملاء</h3></div>
+          <div class="impact-card"><span>∞</span><h3>علاقة أقوى بعد الطلب الأول</h3></div>
+        </div>
+
+        <p class="callout callout--final">
+          ‏Customer's Way Back يساعد التجّار على إعادة العملاء بفهمهم أوّلًا.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 11. Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="brand brand--footer">
+        <span class="brand__mark">CWB</span>
+        <span class="brand__text">
+          <strong>Customer's Way Back</strong>
+          <em>عودة العميل</em>
+        </span>
+      </div>
+      <nav class="footer__links">
+        <a href="#problem">المشكلة</a>
+        <a href="#engine">محرّك القرار</a>
+        <a href="#plan">خطة العودة</a>
+        <a href="#campaign">الحملة</a>
+      </nav>
+      <p class="footer__copy">Customer's Way Back — صُمِّم لتجّار العطور على منصّة زد.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
