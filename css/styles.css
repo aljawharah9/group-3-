@@ -299,6 +299,21 @@ ul, ol { list-style: none; }
 }
 .progress__marker--start { inset-inline-start: 12px; }
 .progress__marker--end { inset-inline-end: 12px; color: var(--brown); }
+.progress-block__goal {
+  margin-top: 1rem;
+  text-align: center;
+  font-family: var(--font-head); font-weight: 700;
+  font-size: .98rem; color: var(--brown);
+}
+
+/* ---------- Dashboard sub-block heading ---------- */
+.dash-subhead { margin: clamp(2.5rem, 5vw, 3.5rem) 0 1.4rem; }
+.dash-subhead h3 {
+  font-size: 1.4rem; color: var(--ink);
+  padding-inline-start: .85rem;
+  border-inline-start: 4px solid var(--gold);
+}
+.dash-subhead p { margin-top: .35rem; color: var(--muted); font-size: .98rem; }
 
 /* ---------- Reason bars (section 4) ---------- */
 .reason {
@@ -415,8 +430,14 @@ ul, ol { list-style: none; }
   background: rgba(201,169,97,.16);
   padding: .25rem .75rem; border-radius: 999px;
 }
-.score { font-family: var(--font-head); font-weight: 800; font-size: 1.05rem; }
-.score-bar { height: 6px; background: var(--beige); border-radius: 999px; overflow: hidden; margin-top: .35rem; }
+.score {
+  display: inline-block;
+  font-family: var(--font-head); font-weight: 800; font-size: .95rem;
+  color: var(--gold-deep);
+  background: rgba(201,169,97,.16);
+  padding: .25rem .75rem; border-radius: 999px;
+}
+.score-bar { height: 6px; background: var(--beige); border-radius: 999px; overflow: hidden; margin-top: .45rem; }
 .score-bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--gold-deep)); }
 
 /* ---------- Action cards ---------- */

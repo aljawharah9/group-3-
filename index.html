@@ -29,10 +29,8 @@
 
       <nav class="nav__links" id="navLinks">
         <a href="#problem">المشكلة</a>
-        <a href="#dashboard">اللوحة</a>
-        <a href="#reasons">الأسباب</a>
+        <a href="#dashboard">لوحة الاسترجاع</a>
         <a href="#engine">محرّك القرار</a>
-        <a href="#plan">خطة العودة</a>
         <a href="#campaign">الحملة</a>
         <a href="#impact">الأثر</a>
         <a class="btn btn--solid btn--sm" href="#hero">ابدأ الاسترجاع</a>
@@ -160,13 +158,16 @@
       </div>
     </section>
 
-    <!-- ===== 3. Dashboard Overview ===== -->
+    <!-- ===== 3. Recovery Dashboard (KPIs + progress + reasons + plan) ===== -->
     <section class="section section--alt" id="dashboard">
       <div class="container">
         <div class="section__head">
           <span class="eyebrow">اكتشف</span>
-          <h2 class="section__title">نظرة عامة على لوحة التاجر</h2>
-          <p class="section__lead">مؤشّرات لحظيّة تكشف حجم تسرّب المشترين لمرة واحدة.</p>
+          <h2 class="section__title">لوحة استرجاع العملاء</h2>
+          <p class="section__lead">
+            تابِع المشترين لمرة واحدة، افهم لماذا يغادرون، وأطلِق خطة
+            الاسترجاع المناسبة.
+          </p>
         </div>
 
         <div class="grid grid--5 kpis">
@@ -202,23 +203,38 @@
             <span class="progress__marker progress__marker--start">15%</span>
             <span class="progress__marker progress__marker--end">30%</span>
           </div>
+          <p class="progress-block__goal">الهدف: رفع معدّل تكرار الشراء من 15% إلى 30%.</p>
         </div>
-      </div>
-    </section>
 
-    <!-- ===== 4. Why Customers Did Not Return ===== -->
-    <section class="section" id="reasons">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">افهم</span>
-          <h2 class="section__title">لماذا لم يعد العملاء؟</h2>
-          <p class="section__lead">توزيع الأسباب الحقيقيّة وراء عدم عودة المشتري لأوّل مرّة.</p>
+        <div class="dash-subhead">
+          <h3>لماذا لم يعد العملاء؟</h3>
+          <p>توزيع الأسباب الحقيقيّة وراء عدم عودة المشتري لأوّل مرّة.</p>
         </div>
         <div class="grid grid--5" id="reasonsGrid"><!-- rendered from js/data.js --></div>
+
+        <div class="dash-subhead">
+          <h3>خطة عودة العميل</h3>
+          <p>قائمة عمل يوميّة جاهزة للتاجر — كل صف خطة عودة مخصّصة.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="planTable">
+            <thead>
+              <tr>
+                <th>العميل</th>
+                <th>المشكلة</th>
+                <th>التشخيص</th>
+                <th>خطة العودة المقترحة</th>
+                <th>درجة الاسترجاع</th>
+                <th>الإجراء</th>
+              </tr>
+            </thead>
+            <tbody><!-- rendered from js/data.js --></tbody>
+          </table>
+        </div>
       </div>
     </section>
 
-    <!-- ===== 5. Feedback Collection ===== -->
+    <!-- ===== 4. Feedback Collection ===== -->
     <section class="section section--alt" id="feedback">
       <div class="container">
         <div class="section__head">
@@ -244,7 +260,7 @@
       </div>
     </section>
 
-    <!-- ===== 6. The Logic Engine ===== -->
+    <!-- ===== 5. The Logic Engine ===== -->
     <section class="section" id="engine">
       <div class="container">
         <div class="section__head">
@@ -275,34 +291,7 @@
       </div>
     </section>
 
-    <!-- ===== 7. Customer Recovery Plan Table ===== -->
-    <section class="section section--alt" id="plan">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow">استرجع</span>
-          <h2 class="section__title">خطة عودة العميل</h2>
-          <p class="section__lead">قائمة عمل يوميّة جاهزة للتاجر — كل صف خطة عودة مخصّصة.</p>
-        </div>
-
-        <div class="table-wrap">
-          <table class="table" id="planTable">
-            <thead>
-              <tr>
-                <th>العميل</th>
-                <th>المشكلة</th>
-                <th>التشخيص</th>
-                <th>خطة العودة المقترحة</th>
-                <th>درجة الاسترجاع</th>
-                <th>الإجراء</th>
-              </tr>
-            </thead>
-            <tbody><!-- rendered from js/data.js --></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 8. Smart Recovery Actions ===== -->
+    <!-- ===== 6. Smart Recovery Actions ===== -->
     <section class="section" id="actions">
       <div class="container">
         <div class="section__head">
@@ -314,7 +303,7 @@
       </div>
     </section>
 
-    <!-- ===== 9. Campaign Builder ===== -->
+    <!-- ===== 7. Campaign Builder ===== -->
     <section class="section section--alt" id="campaign">
       <div class="container">
         <div class="section__head">
@@ -382,7 +371,7 @@
       </div>
     </section>
 
-    <!-- ===== 10. Impact ===== -->
+    <!-- ===== 8. Impact ===== -->
     <section class="section" id="impact">
       <div class="container">
         <div class="section__head">
@@ -408,7 +397,7 @@
 
   </main>
 
-  <!-- ===== 11. Footer ===== -->
+  <!-- ===== 9. Footer ===== -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="brand brand--footer">
@@ -420,8 +409,8 @@
       </div>
       <nav class="footer__links">
         <a href="#problem">المشكلة</a>
+        <a href="#dashboard">لوحة الاسترجاع</a>
         <a href="#engine">محرّك القرار</a>
-        <a href="#plan">خطة العودة</a>
         <a href="#campaign">الحملة</a>
       </nav>
       <p class="footer__copy">Customer's Way Back — صُمِّم لتجّار العطور على منصّة زد.</p>
